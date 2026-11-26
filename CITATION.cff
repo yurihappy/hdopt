@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the accompanying manuscript and this release."
+title: "hdopt: a simplified reference framework for geometry-weighted hybrid D-optimal sampling"
+abstract: >-
+  Simplified implementation framework for the core algorithm: Matern-3/2
+  Gaussian-process covariance, geometry-derived priority weights, a normalised
+  hybrid D-optimal objective, greedy selection with a fixed pilot set, three
+  baselines, a synthetic-data example and unit tests. It demonstrates the method
+  and is not a complete reproduction package, so it cannot reproduce the paper's
+  tables.
+version: 0.1.0
+date-released: 2026-11-25
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Wenshan
+repository-code: "https://github.com/yurihappy/hdopt"
+keywords:
+  - spatial sampling
+  - D-optimal design
+  - Gaussian process
+  - precision agriculture
+  - UAV remote sensing
