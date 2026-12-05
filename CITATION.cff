@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived table, please cite the manuscript and this release."
+title: "hdopt: geometry-weighted hybrid D-optimal sampling for field scouting"
+abstract: >-
+  Method and derived data for a geometry-weighted hybrid D-optimal sampling
+  design. The package contains the Matern-3/2 covariance, the priority weights
+  from the distance to a pivot cell (Eq. 4), the hybrid D-optimal criterion,
+  greedy construction with a fixed pilot set, three baselines and the evaluation
+  metrics, together with the derived 533-cell reference table and a script that
+  recomputes the k = 40 metrics of Table 2.
+version: 0.2.0
+date-released: 2026-12-06
+license: MIT
+authors:
+  - name: "hdopt contributors"
+repository-code: "https://github.com/yurihappy/hdopt"
+keywords:
+  - spatial sampling
+  - D-optimal design
+  - Gaussian process
+  - precision agriculture
+  - UAV remote sensing
